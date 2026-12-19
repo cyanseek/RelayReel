@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="用你手边的工具，接力重绘《末班星车》的四秒。写一个分镜、做一段动画、挑出一个接缝。">
+<meta property="og:image" content="https://cyanseek.github.io/RelayReel/demo/poster.jpg">
+<title>接力重绘 · RelayReel</title>
+<link rel="stylesheet" href="style.css"><script defer src="relay.js"></script><script defer src="desk.js"></script>
+</head><body>
+<header><a class="brand" href="./"><svg viewBox="0 0 42 36" width="34" aria-hidden="true"><path fill="currentColor" d="M1 12L41 1 27 35 18 21 35 6 15 18Z"/></svg>RelayReel <span>接力重绘</span></a><nav><a href="#board">分镜台</a><a href="#guide">怎么参与</a><a href="https://github.com/cyanseek/RelayReel">GitHub ↗</a></nav></header>
+<main>
+<section class="hero"><div>
+<small>OPEN ANIMATION　/　VOL. 01</small><h1>这四秒，<br>换你来画<span>。</span></h1>
+<p>末班车就要开了。女孩放飞一架纸飞机，<br>却在车窗里看见了另一架。</p>
+<a class="cta" href="#board">挑一个镜头　↓</a><a class="link" href="#guide">我不会做动画</a>
+</div>
+<figure><video playsinline preload="metadata" poster="demo/poster.jpg" controls src="demo/demo.mp4" aria-label="末班星车十二秒原创基准试片"></video>
+<figcaption><b>末班星车</b>　原创基准试片 <span>00:12　/　24 FPS</span></figcaption></figure></section>
+<section id="board">
+<div class="bar"><div><small>01　/　SHOT BOARD</small><h2>接哪一棒？</h2></div><button id="sync">刷新认领状态 ↻</button></div>
+<div id="shots"></div><p id="status" role="status">读取 GitHub 公开评论中…</p>
+<div class="panel">
+<div class="brief"><div class="bar"><small id="time"></small><button id="preview">▷ 看这四秒</button></div>
+<h2 id="title"></h2><p id="beat"></p><dl><dt>入镜</dt><dd id="start"></dd><dt>出镜</dt><dd id="end"></dd></dl><p id="owner"></p>
+</div>
+<div class="work">
+<div role="group" aria-label="参与方式" id="modes"><button data-key="board">写分镜</button><button data-key="clip">做成片</button><button data-key="review">帮审片</button></div>
+<p id="help"></p><textarea id="task" readonly aria-label="给你的 Agent 的任务"></textarea>
+<div class="actions"><button class="cta" id="copy">复制给 Agent</button><a class="link" id="link" target="_blank" rel="noopener">去镜头讨论 ↗</a></div>
+<div id="info" role="status"></div></div></div>
+</section>
+<section id="guide"><small>02　/　HOW IT WORKS</small><h2>一条评论也能参与</h2>
+<div class="guide"><article><strong>01　选一格</strong><p>挑一个镜头。想写分镜或帮审片，在对应的 GitHub 讨论里用 <code>/board</code> 或 <code>/review</code> 开头即可。无需付费模型，也可以手写。</p></article>
+<article><strong>02　接一棒</strong><p>只有做成片才需要认领。单独一行发 <code>/claim</code>，刷新确认你的名字，48 小时内交稿。用纸笔、Blender 或自己的 Agent，工具任选。</p></article>
+<article><strong>03　看合片</strong><p>提交来源、许可与校验值。维护者核对文件、动作接缝和授权，通过后按镜号拼片，保留署名与各版记录。上方播放的是首版参考片。</p></article></div>
+<details><summary>成片交什么？</summary><p>单镜 4 秒、96 帧、24 fps、1280×720、H.264、yuv420p、无音轨。用仓库工具 <code>python tools/film.py check S01.mp4</code> 预检。<a href="https://github.com/cyanseek/RelayReel/blob/main/CONTRIBUTING.md">交稿格式与验收规则 ↗</a></p></details>
+<details><summary>想重绘别的作品？</summary><p>欢迎提议具体想改变的动作、节奏或结局。请用文字描述，提供原创、公版或明确许可范围的依据。请勿上传未获授权的片段、角色素材和音轨。<a href="https://github.com/cyanseek/RelayReel/issues/new?template=pitch.md">提交企划 ↗</a></p></details>
+<details><summary>费用和署名</summary><p>本站不收款、不托管密钥，不要求购买生成额度。外部工具费用自行决定。公开评论会显示 GitHub 用户名，投稿请写明署名、使用工具与授权。<a href="https://github.com/cyanseek/RelayReel/blob/main/RIGHTS.md">素材许可与异议入口 ↗</a></p></details>
+</section></main><footer>RelayReel　/　接力重绘 <a href="https://github.com/cyanseek/RelayReel">Open source · MIT ↗</a></footer>
+<noscript>请开启 JavaScript 或直接前往 GitHub 仓库查看镜头。</noscript></body></html>
