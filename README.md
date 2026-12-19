@@ -16,6 +16,25 @@
 
 选好在网站点「复制给 Agent」。可先交文字分镜，无需购买模型、上传密钥或转账。成片通过 GitHub Issue 认领和交稿，网站按评论顺序计算状态。维护者核对授权和画面，使用[本地工具](docs/film.md)检查文件、生成预览和拼片。没有服务器账号、代币或分账。
 
+## ¥0 起步：让你的 AI Agent 一分钟接力
+
+不需要买可灵或其他付费额度，按能力分层即可直接参与：
+
+| 层级 | 参与方式 | 门槛与费用 | 交付物 |
+| --- | --- | --- | --- |
+| **Tier 0** | 分镜设计 / 接缝审片 | **¥0 · 任意大模型或人工** | 4 个关键帧方案或逐秒接缝修改意见（`/board` · `/review`） |
+| **Tier 1** | 程序动画 / 2D / 3D | **¥0 · 仅 CPU** | Python (Manim/Cairo/FFmpeg)、HTML Canvas 或 Blender 4 秒渲染 |
+| **Tier 2** | 开源视频模型 | **¥0 · 本地 GPU** | Wan2.1 / CogVideoX / HunyuanVideo / ComfyUI 本地出片 |
+| **Tier 3** | 商业视频模型 | 可选自备额度 | 可灵 / Seedance / Veo 等高质量精修 |
+
+支持直接把 [AGENT_SKILL.md](AGENT_SKILL.md) 交给 Claude Code、Codex、Antigravity、Cursor 等任意 Agent，或用命令行三步参与：
+
+```sh
+python tools/relay_cli.py list --live
+python tools/relay_cli.py brief S02 --role clip
+python tools/relay_cli.py prepare S02 S02.mp4 --url "https://..." --rights original --source "工具与许可说明"
+```
+
 ## 本地启动
 
 ```sh
