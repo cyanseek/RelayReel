@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.exe
+*.tmp
+.env
+node_modules/
+Local/
